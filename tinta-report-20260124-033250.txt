@@ -1,0 +1,727 @@
+=== TINTA REPORT ===
+app 1.1, Sat Jan 24 03:32:31 GMT+01:00 2026
+device Rakuten Kobo Inc. tolino vision 6 / tolino / sun8iw15p1 / .9b6dc8f 20240904-110945
+android 8.1.0 (27), kernel 4.9.56
+screen 1264x1590
+battery 4%, 3615 mV, 31.8 C, plugged 0
+Без сна: расход пока считается за 52 мин, спал 0% времени
+Со сном: 6.1% в час за 29 мин, спал 62% времени
+sleeps measured 0, last fell asleep in -1.0 s
+suspended since boot 15894 s of 21284 s
+power_enhance_enable now 0
+front light 99, cpu powersave, 480 МГц
+
+=== SYSTEM SETTINGS (without root) ===
+timetick_wakeup_enable=0
+power_enhance_sleep_reason=2
+global_2ss_set_up_ap_timeout_ms=500
+current_sleep_screen_type=1
+screen_off_timeout=2147483647
+sleep_screen_mode=2
+power_off_timeout=0
+power_enhance_enable=0
+power_enhance_state=1
+power_idle_enable=0
+
+=== TINTA SETTINGS ===
+font=trixie-pro-2
+justify=0
+keysNext=21
+keysPrev=22
+keysSeen=1
+line=90
+mb=0
+ml=8
+mr=8
+mt=8
+night=1
+peOriginal=0
+peSaved=0
+refreshMethod=0
+rootCpu=0
+scale=95
+size=62
+sleep=0
+sleepDelay=0
+sleepWanted=0
+tapZones=2
+weight=2
+word=80
+
+=== CRASHES ===
+
+=== JOURNAL (newest last) ===
+01-24 01:58:51.998 APP start, device tolino vision 6
+01-24 01:58:52.449 APP resume
+01-24 01:59:16.515 KEY down 4
+01-24 01:59:16.524 KEY up 4, held 5 ms
+01-24 01:59:55.008 BOOK open epub, 15108 KB, 233 parts, 1897 ms
+01-24 01:59:58.230 PAGE 1, 28 ms
+01-24 01:59:58.231 KEY down 22
+01-24 01:59:58.235 KEY up 22, held 163 ms
+01-24 01:59:59.746 PAGE -1, 1 ms
+01-24 01:59:59.747 KEY down 21
+01-24 01:59:59.751 KEY up 21, held 153 ms
+01-24 02:00:03.133 PAGE 1, 1 ms
+01-24 02:00:03.134 KEY down 22
+01-24 02:00:03.137 KEY up 22, held 127 ms
+01-24 02:00:26.931 SAVE epub ok, 7620 ms
+01-24 02:00:34.876 SAVE epub ok, 7028 ms
+01-24 02:02:13.592 SAVE epub ok, 6676 ms
+01-24 02:02:22.172 PAGE 1, 402 ms
+01-24 02:02:23.853 SAVE epub ok, 7197 ms
+01-24 02:02:26.542 PAGE 1, 2 ms
+01-24 02:02:26.544 KEY down 22
+01-24 02:02:26.548 KEY up 22, held 163 ms
+01-24 02:02:28.636 PAGE -1, 1 ms
+01-24 02:02:28.641 KEY down 21
+01-24 02:02:28.648 KEY up 21, held 100 ms
+01-24 02:02:29.853 PAGE -1, 1 ms
+01-24 02:02:29.855 KEY down 21
+01-24 02:02:29.865 KEY up 21, held 120 ms
+01-24 02:02:33.392 SAVE epub ok, 9539 ms
+01-24 02:07:08.297 BATTERY 10%, segment 495 s, suspended 0 s, used 3%, normal mode
+01-24 02:07:27.033 BATTERY 9%, segment 18 s, suspended 0 s, used 1%, normal mode
+01-24 02:07:27.042 POWER sleep between pages on, system value before: 0
+01-24 02:07:51.033 SLEEP fell asleep in ~6.2 s, slept 9.5 s
+01-24 02:08:21.508 BATTERY 9%, segment 30 s, suspended 0 s, used 0%, sleep mode
+01-24 02:08:21.539 APP pause
+01-24 02:08:29.445 APP resume
+01-24 02:08:29.451 CPU powersave requested, now '/system/bin/sh: <stdin>[1]: can't create /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: Permission denied', ok=false
+01-24 02:08:30.061 CPU powersave requested, now '/system/bin/sh: <stdin>[1]: can't create /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: Permission denied', ok=false
+01-24 02:08:35.633 CPU powersave requested, now '/system/bin/sh: <stdin>[1]: can't create /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: Permission denied', ok=false
+01-24 02:08:35.659 BATTERY 9%, segment 6 s, suspended 0 s, used 0%, sleep mode
+01-24 02:08:38.135 CPU powersave requested, now '/system/bin/sh: <stdin>[1]: can't create /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: Permission denied', ok=false
+01-24 02:08:38.165 BATTERY 9%, segment 2 s, suspended 0 s, used 0%, sleep mode
+01-24 02:08:42.329 CPU powersave requested, now '/system/bin/sh: <stdin>[1]: can't create /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: Permission denied', ok=false
+01-24 02:08:42.352 BATTERY 9%, segment 4 s, suspended 0 s, used 0%, sleep mode
+01-24 02:12:00.027 SLEEP fell asleep in ~10.0 s, slept 168.4 s
+01-24 02:12:01.158 BATTERY 9%, segment 198 s, suspended 168 s, used 0%, sleep mode
+01-24 02:12:01.213 APP pause
+01-24 02:12:23.337 APP start, device tolino vision 6
+01-24 02:12:25.400 BOOK open epub, 15108 KB, 233 parts, 1721 ms
+01-24 02:12:25.416 APP resume
+01-24 02:12:27.874 PAGE 1, 1 ms
+01-24 02:12:31.787 PAGE 1, 1 ms
+01-24 02:12:31.792 KEY down 22
+01-24 02:12:31.799 KEY up 22, held 163 ms
+01-24 02:12:33.554 PAGE -1, 1 ms
+01-24 02:12:33.558 KEY down 21
+01-24 02:12:33.562 KEY up 21, held 184 ms
+01-24 02:12:34.670 PAGE -1, 1 ms
+01-24 02:12:34.675 KEY down 21
+01-24 02:12:34.680 KEY up 21, held 120 ms
+01-24 02:12:35.846 PAGE -1, 50 ms
+01-24 02:12:35.852 KEY down 21
+01-24 02:12:35.855 KEY up 21, held 123 ms
+01-24 02:12:36.900 PAGE -1, 48 ms
+01-24 02:12:36.905 KEY down 21
+01-24 02:12:36.909 KEY up 21, held 94 ms
+01-24 02:13:41.027 SLEEP fell asleep in ~6.1 s, slept 36.0 s
+01-24 02:16:17.033 SLEEP fell asleep in ~6.0 s, slept 102.7 s
+01-24 02:16:26.213 BATTERY 8%, segment 240 s, suspended 138 s, used 1%, sleep mode
+01-24 02:16:26.238 APP pause
+01-24 02:18:03.108 APP start, device tolino vision 6
+01-24 02:18:04.480 BOOK open epub, 15108 KB, 233 parts, 1133 ms
+01-24 02:18:04.489 APP resume
+01-24 02:20:01.065 SLEEP fell asleep in ~6.1 s, slept 89.1 s
+01-24 02:20:01.069 KEY down 4
+01-24 02:20:01.091 KEY up 4, held 5 ms
+01-24 02:21:13.032 SLEEP fell asleep in ~6.0 s, slept 24.4 s
+01-24 02:21:28.183 SAVE epub ok, 7833 ms
+01-24 02:22:31.030 SLEEP fell asleep in ~6.0 s, slept 18.8 s
+01-24 02:22:35.021 KEY down 4
+01-24 02:22:35.028 KEY up 4, held 5 ms
+01-24 02:22:42.376 SAVE epub ok, 7348 ms
+01-24 02:24:37.024 SLEEP fell asleep in ~6.1 s, slept 97.4 s
+01-24 02:25:49.025 SLEEP fell asleep in ~6.1 s, slept 57.9 s
+01-24 02:26:46.024 SLEEP fell asleep in ~6.0 s, slept 18.9 s
+01-24 02:26:52.739 KEY down 4
+01-24 02:26:52.745 KEY up 4, held 5 ms
+01-24 02:30:12.029 SLEEP fell asleep in ~6.7 s, slept 177.2 s
+01-24 02:32:52.024 SLEEP fell asleep in ~9.7 s, slept 135.7 s
+01-24 02:32:54.933 BATTERY 6%, segment 890 s, suspended 619 s, used 1%, sleep mode
+01-24 02:33:27.434 BATTERY 6%, segment 32 s, suspended 0 s, used 0%, sleep mode
+01-24 02:33:51.026 SLEEP fell asleep in ~6.1 s, slept 9.5 s
+01-24 02:33:51.069 BATTERY 6%, segment 23 s, suspended 9 s, used 0%, sleep mode
+01-24 02:33:51.085 POWER sleep between pages off, system value before: 0
+01-24 02:33:53.478 BATTERY 6%, segment 2 s, suspended 0 s, used 0%, normal mode
+01-24 02:33:53.485 POWER sleep between pages on, system value before: 0
+01-24 02:34:11.030 SLEEP fell asleep in ~6.0 s, slept 3.2 s
+01-24 02:37:18.023 SLEEP fell asleep in ~7.5 s, slept 76.3 s
+01-24 02:39:31.025 SLEEP fell asleep in ~10.4 s, slept 86.9 s
+01-24 02:39:44.569 KEY down 21
+01-24 02:39:44.577 BATTERY 5%, segment 351 s, suspended 166 s, used 1%, sleep mode
+01-24 02:39:44.586 POWER sleep between pages off, system value before: 0
+01-24 02:39:44.587 POWER rescue by a very long press
+01-24 02:39:44.590 KEY up 21, held 210 ms
+01-24 02:39:51.844 KEY down 22
+01-24 02:39:51.848 KEY up 22, held 180 ms
+01-24 02:43:38.306 BATTERY 5%, segment 233 s, suspended 0 s, used 0%, normal mode
+01-24 02:43:38.329 APP pause
+01-24 02:43:48.816 APP start, device tolino vision 6
+01-24 02:43:50.143 BOOK open epub, 15108 KB, 233 parts, 1126 ms
+01-24 02:43:50.151 APP resume
+01-24 02:45:56.168 PAGE 1, 1 ms
+01-24 02:45:56.169 KEY down 21
+01-24 02:45:56.172 KEY up 21, held 103 ms
+01-24 02:45:58.269 PAGE 1, 1 ms
+01-24 02:45:58.271 KEY down 21
+01-24 02:45:58.273 KEY up 21, held 126 ms
+01-24 02:45:59.026 PAGE 1, 1 ms
+01-24 02:45:59.027 KEY down 21
+01-24 02:45:59.030 KEY up 21, held 147 ms
+01-24 02:45:59.716 PAGE 1, 1 ms
+01-24 02:45:59.717 KEY down 21
+01-24 02:45:59.720 KEY up 21, held 153 ms
+01-24 02:46:00.357 PAGE 1, 2 ms
+01-24 02:46:00.358 KEY down 21
+01-24 02:46:00.361 KEY up 21, held 120 ms
+01-24 02:46:01.016 PAGE 1, 1 ms
+01-24 02:46:01.017 KEY down 21
+01-24 02:46:01.020 KEY up 21, held 137 ms
+01-24 02:46:01.587 PAGE 1, 1 ms
+01-24 02:46:01.588 KEY down 21
+01-24 02:46:01.591 KEY up 21, held 127 ms
+01-24 02:46:02.171 PAGE 1, 1 ms
+01-24 02:46:02.190 KEY down 21
+01-24 02:46:02.259 KEY up 21, held 127 ms
+01-24 02:46:02.942 PAGE 1, 1 ms
+01-24 02:46:02.943 KEY down 21
+01-24 02:46:02.948 KEY up 21, held 137 ms
+01-24 02:46:03.642 PAGE 1, 1 ms
+01-24 02:46:03.644 KEY down 21
+01-24 02:46:03.646 KEY up 21, held 124 ms
+01-24 02:46:04.177 PAGE 1, 1 ms
+01-24 02:46:04.179 KEY down 21
+01-24 02:46:04.183 KEY up 21, held 127 ms
+01-24 02:46:04.812 PAGE 1, 1 ms
+01-24 02:46:04.813 KEY down 21
+01-24 02:46:04.816 KEY up 21, held 118 ms
+01-24 02:46:05.566 PAGE 1, 1 ms
+01-24 02:46:05.568 KEY down 21
+01-24 02:46:05.570 KEY up 21, held 103 ms
+01-24 02:46:07.311 PAGE 1, 1 ms
+01-24 02:46:07.312 KEY down 21
+01-24 02:46:07.315 KEY up 21, held 90 ms
+01-24 02:46:07.932 PAGE 1, 1 ms
+01-24 02:46:07.933 KEY down 21
+01-24 02:46:07.936 KEY up 21, held 120 ms
+01-24 02:46:08.559 PAGE 1, 1 ms
+01-24 02:46:08.564 KEY down 21
+01-24 02:46:08.567 KEY up 21, held 143 ms
+01-24 02:46:09.148 PAGE 1, 1 ms
+01-24 02:46:09.149 KEY down 21
+01-24 02:46:09.153 KEY up 21, held 106 ms
+01-24 02:46:09.700 PAGE 1, 1 ms
+01-24 02:46:09.701 KEY down 21
+01-24 02:46:09.706 KEY up 21, held 139 ms
+01-24 02:46:10.306 PAGE 1, 1 ms
+01-24 02:46:10.308 KEY down 21
+01-24 02:46:10.310 KEY up 21, held 137 ms
+01-24 02:46:10.877 PAGE 1, 1 ms
+01-24 02:46:10.878 KEY down 21
+01-24 02:46:10.881 KEY up 21, held 127 ms
+01-24 02:46:11.466 PAGE 1, 40 ms
+01-24 02:46:11.467 KEY down 21
+01-24 02:46:11.469 KEY up 21, held 101 ms
+01-24 02:46:12.005 PAGE 1, 0 ms
+01-24 02:46:12.006 KEY down 21
+01-24 02:46:12.012 KEY up 21, held 140 ms
+01-24 02:46:14.486 PAGE 1, 1 ms
+01-24 02:46:14.487 KEY down 21
+01-24 02:46:14.490 KEY up 21, held 73 ms
+01-24 02:46:15.003 PAGE 1, 1 ms
+01-24 02:46:15.008 KEY down 21
+01-24 02:46:15.012 KEY up 21, held 94 ms
+01-24 02:46:15.709 PAGE 1, 1 ms
+01-24 02:46:15.710 KEY down 21
+01-24 02:46:15.714 KEY up 21, held 109 ms
+01-24 02:46:17.866 PAGE 1, 1 ms
+01-24 02:46:17.867 KEY down 21
+01-24 02:46:17.869 KEY up 21, held 93 ms
+01-24 02:46:19.665 PAGE 1, 0 ms
+01-24 02:46:19.666 KEY down 21
+01-24 02:46:19.669 KEY up 21, held 110 ms
+01-24 02:46:20.526 PAGE 1, 0 ms
+01-24 02:46:20.527 KEY down 21
+01-24 02:46:20.530 KEY up 21, held 153 ms
+01-24 02:46:21.026 PAGE 1, 1 ms
+01-24 02:46:21.028 KEY down 21
+01-24 02:46:21.031 KEY up 21, held 100 ms
+01-24 02:46:21.749 PAGE 1, 0 ms
+01-24 02:46:21.750 KEY down 21
+01-24 02:46:21.752 KEY up 21, held 120 ms
+01-24 02:46:22.294 PAGE 1, 1 ms
+01-24 02:46:22.295 KEY down 21
+01-24 02:46:22.298 KEY up 21, held 101 ms
+01-24 02:46:23.446 PAGE 1, 1 ms
+01-24 02:46:23.451 KEY down 21
+01-24 02:46:23.454 KEY up 21, held 60 ms
+01-24 02:46:26.072 PAGE 1, 1 ms
+01-24 02:46:26.073 KEY down 21
+01-24 02:46:26.076 KEY up 21, held 114 ms
+01-24 02:46:26.843 PAGE 1, 1 ms
+01-24 02:46:26.844 KEY down 21
+01-24 02:46:26.847 KEY up 21, held 110 ms
+01-24 02:46:39.919 PAGE 1, 0 ms
+01-24 02:46:39.920 KEY down 21
+01-24 02:46:39.923 KEY up 21, held 143 ms
+01-24 02:47:11.485 PAGE 1, 1 ms
+01-24 02:47:11.486 KEY down 21
+01-24 02:47:11.489 KEY up 21, held 143 ms
+01-24 02:47:49.523 PAGE 1, 2 ms
+01-24 02:47:49.524 KEY down 21
+01-24 02:47:49.527 KEY up 21, held 160 ms
+01-24 02:47:51.922 PAGE 1, 57 ms
+01-24 02:47:51.923 KEY down 21
+01-24 02:47:51.926 KEY up 21, held 133 ms
+01-24 02:47:58.335 PAGE 1, 0 ms
+01-24 02:47:58.336 KEY down 21
+01-24 02:47:58.339 KEY up 21, held 110 ms
+01-24 02:47:59.625 PAGE 1, 0 ms
+01-24 02:47:59.630 KEY down 21
+01-24 02:47:59.633 KEY up 21, held 147 ms
+01-24 02:48:01.695 PAGE 1, 1 ms
+01-24 02:48:01.696 KEY down 21
+01-24 02:48:01.699 KEY up 21, held 157 ms
+01-24 02:48:02.909 PAGE 1, 0 ms
+01-24 02:48:02.910 KEY down 21
+01-24 02:48:02.912 KEY up 21, held 123 ms
+01-24 02:48:04.382 PAGE 1, 1 ms
+01-24 02:48:04.383 KEY down 21
+01-24 02:48:04.385 KEY up 21, held 150 ms
+01-24 02:48:44.999 PAGE 1, 1 ms
+01-24 02:48:45.000 KEY down 21
+01-24 02:48:45.003 KEY up 21, held 106 ms
+01-24 02:50:24.397 PAGE 1, 1 ms
+01-24 02:50:24.398 KEY down 21
+01-24 02:50:24.401 KEY up 21, held 130 ms
+01-24 02:51:21.375 PAGE 1, 0 ms
+01-24 02:51:21.376 KEY down 21
+01-24 02:51:21.379 KEY up 21, held 147 ms
+01-24 02:52:15.569 PAGE 1, 0 ms
+01-24 02:52:15.570 KEY down 21
+01-24 02:52:15.572 KEY up 21, held 150 ms
+01-24 02:53:14.455 PAGE 1, 0 ms
+01-24 02:53:14.460 KEY down 21
+01-24 02:53:14.463 KEY up 21, held 130 ms
+01-24 02:54:25.378 PAGE 1, 0 ms
+01-24 02:54:25.380 KEY down 21
+01-24 02:54:25.382 KEY up 21, held 136 ms
+01-24 02:55:14.879 PAGE 1, 0 ms
+01-24 02:55:14.880 KEY down 21
+01-24 02:55:14.882 KEY up 21, held 143 ms
+01-24 02:56:22.495 PAGE 1, 1 ms
+01-24 02:56:22.496 KEY down 21
+01-24 02:56:22.499 KEY up 21, held 150 ms
+01-24 02:57:22.022 PAGE 1, 0 ms
+01-24 02:57:22.023 KEY down 21
+01-24 02:57:22.026 KEY up 21, held 134 ms
+01-24 02:58:23.519 PAGE 1, 1 ms
+01-24 02:58:23.520 KEY down 21
+01-24 02:58:23.523 KEY up 21, held 116 ms
+01-24 02:59:33.381 PAGE 1, 0 ms
+01-24 02:59:33.382 KEY down 21
+01-24 02:59:33.385 KEY up 21, held 137 ms
+01-24 03:00:34.785 PAGE 1, 0 ms
+01-24 03:00:34.786 KEY down 21
+01-24 03:00:34.789 KEY up 21, held 160 ms
+01-24 03:01:51.646 PAGE 1, 1 ms
+01-24 03:01:51.651 KEY down 21
+01-24 03:01:51.654 KEY up 21, held 157 ms
+01-24 03:04:34.977 PAGE 1, 0 ms
+01-24 03:04:34.978 KEY down 21
+01-24 03:04:34.981 KEY up 21, held 123 ms
+01-24 03:13:20.341 PAGE 1, 0 ms
+01-24 03:13:20.342 KEY down 21
+01-24 03:13:20.344 KEY up 21, held 166 ms
+01-24 03:14:00.851 PAGE 1, 46 ms
+01-24 03:14:00.852 KEY down 21
+01-24 03:14:00.855 KEY up 21, held 143 ms
+01-24 03:15:04.212 PAGE 1, 1 ms
+01-24 03:15:04.213 KEY down 21
+01-24 03:15:04.216 KEY up 21, held 150 ms
+01-24 03:16:17.588 PAGE 1, 0 ms
+01-24 03:16:17.590 KEY down 21
+01-24 03:16:17.592 KEY up 21, held 133 ms
+01-24 03:19:09.811 PAGE 1, 1 ms
+01-24 03:19:09.812 KEY down 21
+01-24 03:19:09.815 KEY up 21, held 160 ms
+01-24 03:20:31.552 PAGE 1, 1 ms
+01-24 03:20:31.553 KEY down 21
+01-24 03:20:31.556 KEY up 21, held 154 ms
+01-24 03:22:41.329 PAGE 1, 0 ms
+01-24 03:22:41.334 KEY down 21
+01-24 03:22:41.337 KEY up 21, held 133 ms
+01-24 03:24:03.738 PAGE 1, 0 ms
+01-24 03:24:03.739 KEY down 21
+01-24 03:24:03.742 KEY up 21, held 133 ms
+01-24 03:25:19.162 PAGE 1, 1 ms
+01-24 03:25:19.163 KEY down 21
+01-24 03:25:19.166 KEY up 21, held 147 ms
+01-24 03:26:46.442 PAGE 1, 0 ms
+01-24 03:26:46.443 KEY down 21
+01-24 03:26:46.446 KEY up 21, held 141 ms
+01-24 03:27:45.379 PAGE 1, 0 ms
+01-24 03:27:45.380 KEY down 21
+01-24 03:27:45.382 KEY up 21, held 140 ms
+01-24 03:29:51.095 PAGE 1, 0 ms
+01-24 03:29:51.096 KEY down 21
+01-24 03:29:51.099 KEY up 21, held 90 ms
+01-24 03:30:56.074 PAGE 1, 1 ms
+01-24 03:30:56.075 KEY down 21
+01-24 03:30:56.078 KEY up 21, held 164 ms
+01-24 03:32:04.092 PAGE 1, 0 ms
+01-24 03:32:04.093 KEY down 21
+01-24 03:32:04.095 KEY up 21, held 154 ms
+01-24 03:32:31.110 BATTERY 4%, segment 2920 s, suspended 0 s, used 1%, normal mode
+
+=== ROOT ===
+--- settings (power)
+[system]
+current_sleep_screen_type=1
+global_2ss_set_up_ap_timeout_ms=500
+power_enhance_enable=0
+power_enhance_sleep_reason=2
+power_enhance_state=1
+power_idle_enable=0
+power_off_timeout=0
+screen_off_timeout=2147483647
+sleep_screen_mode=2
+timetick_wakeup_enable=0
+[global]
+low_battery_sound_timeout=0
+low_power=1
+power_sounds_enabled=1
+wifi_sleep_policy=2
+wifi_wakeup_available=0
+wifi_wakeup_enabled=1
+[secure]
+camera_double_tap_power_gesture_disabled=1
+double_tap_to_wake=1
+long_press_timeout=500
+multi_press_timeout=300
+screensaver_activate_on_sleep=0
+sleep_timeout=-1
+wake_gesture_enabled=1
+
+--- getprop
+[init.svc.power-hal-1-0]: [running]
+[persist.mode.sleep]: [false]
+[ro.board.platform]: [virgo]
+[ro.boottime.power-hal-1-0]: [14774592952]
+[ro.build.display.id]: [.9b6dc8f 20240904-110945]
+[ro.hw.epd_resolution]: [1680x1264]
+[ro.hw.epd_vcom]: [-1480mV]
+[ro.hw.epd_waveform]: [400_B037_HH0B01_ED070KH3U3_VD1400-GOB_TC.awf]
+[ro.hw.panel]: [/vendor/bin/ntx_hwconfig-static -s /dev/block/mmcblk0 EPD_Flags CFA]
+[ro.product.board]: [exdroid]
+[ro.product.model]: [tolino vision 6]
+[sys.2step.sleep_reason]: [2]
+[sys.suspendHandWrite.status]: [true]
+
+--- sys/power
+autosleep
+pm_async
+pm_freeze_timeout
+pm_print_times
+pm_test
+pm_wakeup_irq
+state
+state-extended
+wake_lock
+wake_unlock
+wakeup_count
+state: freeze standby mem
+wake_lock: PowerManagerService.Display PowerManagerService.WakeLocks
+wake_unlock: PowerManagerService.Broadcasts
+autosleep: off
+wakeup_count: 
+pm_async: 1
+
+--- cpu
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies: 480000 720000 816000 1008000 1200000 1416000 1512000 1608000 1800000 
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors: interactive conservative ondemand userspace powersave performance 
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: 480000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_driver: cpufreq-sunxi
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: powersave
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: 720000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq: 480000
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_setspeed: <unsupported>
+/sys/devices/system/cpu/online: 0-3
+
+--- wake locks
+  mWakefulness=Awake
+  mWakefulnessChanging=false
+  mStayOn=false
+  mHalAutoSuspendModeEnabled=false
+  mWakeLockSummary=0x0
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=true
+  mDecoupleHalAutoSuspendModeFromDisplayConfig=false
+  mSuspendWhenScreenOffDueToProximityConfig=false
+  mStayOnWhilePluggedInSetting=0
+Wake Locks: size=0
+Suspend Blockers: size=4
+  PowerManagerService.WakeLocks: ref count=0
+Display Power: state=ON
+
+--- wakeup sources
+name					active_count	event_count	wakeup_count	expire_count	active_since	total_time	max_time	last_change	prevent_suspend_time
+PowerManagerService.Display     	56		56		0		0		3185367		5224256		3185367		2209589		0
+PowerManagerService.WakeLocks   	271		271		1		0		0		723368		25208		5392894		0
+0-0010                          	319		4127		0		319		0		172924		3501		5390026		0
+usb_connecting                  	2		4		0		0		0		34599		32847		731755		0
+PowerManagerService.Broadcasts  	120		120		0		0		0		19244		1717		2209771		0
+event0                          	1114		1114		114		0		0		15745		341		5381341		0
+NETLINK                         	1377		1377		218		0		0		15537		342		5353676		0
+event1                          	7343		7343		0		0		0		9197		96		5389662		0
+battery                         	275		275		111		0		0		4857		484		5353663		0
+soc@03000000:gpio-keys          	263		285		0		0		0		2398		46		5362353		0
+[timerfd]                       	374		374		40		0		0		2344		282		2209576		0
+[timerfd]                       	284		284		0		0		0		1472		282		5358573		0
+ac                              	1		1		0		0		0		485		485		5622		0
+usb                             	1		1		0		0		0		484		484		5621		0
+eventpoll                       	8457		8457		94		0		0		82		0		5389662		0
+eventpoll                       	1377		1377		218		0		0		17		1		5353676		0
+charger                         	1		1		0		0		0		11		11		5148		0
+eventpoll                       	554		658		40		0		0		5		0		5358573		0
+rtc_ricoh619                    	0		0		0		0		0		0		0		836		0
+name					active_count	event_count	wakeup_count	expire_count	active_since	total_time	max_time	last_change	prevent_suspend_time
+
+--- suspend stats
+success: 171
+fail: 158
+failed_freeze: 5
+failed_prepare: 0
+failed_suspend: 153
+failed_suspend_late: 0
+failed_suspend_noirq: 0
+failed_resume: 0
+failed_resume_early: 0
+failed_resume_noirq: 0
+failures:
+  last_failed_dev:	ricoh619-battery
+			ricoh619-battery
+  last_failed_errno:	-1
+			-1
+  last_failed_step:	suspend
+			suspend
+
+--- kernel log
+[ 2209.297256] PM: resume of devices complete after 3.518 msecs
+[ 2209.298359] PMU: ricoh61x_resume_work : soc_current(541), soc_voltage(1000), Diff(-459), is_low_current(0), , cc_delta=-2
+[ 2209.299127] PM: Finishing wakeup.
+[ 2209.301150] PMU: ricoh61x_resume_work : temp_cc_delta_cap_mas(-4272), extra value(-361) ==========
+[ 2209.311016] PM: suspend exit 2026-01-24 01:39:30.017129918 UTC
+[ 2209.312247] PMU:check_charge_status_2 Resume Sus_soc(543), cc(-2)
+[ 2209.337959] PMU: ricoh61x_resume_work : STATUS(7), DSOC(541), RSOC(541), init_pswr*100(500), cc_delta(41) ====================
+[ 2209.511422] PM: suspend entry 2026-01-24 01:39:30.217524105 UTC
+[ 2209.511443] PM: Syncing filesystems ... done.
+[ 2209.512027] PM: Preparing system for sleep (mem)
+[ 2209.518097] PM: Suspending system (mem)
+[ 2209.520713] kx122_suspend(3131),sleep=0,irq1=27
+[ 2209.533150] kx122_suspend,enable irq wakeup source 27
+[ 2209.535421] PMU: ricoh61x_battery_suspend START ================================================================================
+[ 2209.545536] PMU : ricoh61x_battery_suspend : Suspend : temp_cc_delta_cap_mas is -4272, cc_delta is 20940, last_cc_delta_cap_mas is 20940
+[ 2209.554411] PMU: ricoh61x_battery_suspend status(7), rrf(0), suspend_soc(541), suspend_cc(0)
+[ 2209.554424] PMU: ricoh61x_battery_suspend DSOC(541), init_pswr(5), cc_delta(41)
+[ 2209.576644] PMU: ricoh61x_battery_suspend : STATUS(7), DSOC(541), RSOC(500), init_pswr*100(500), cc_delta(0) ====================
+[ 2209.576662] PMU: ricoh61x_battery_suspend : fl_current(5873), slp_state(0), sus_current(17500), hiber_current(1059)
+[ 2209.597574] G2D: g2d_suspend.
+[ 2209.597593] G2D: g2d_suspend succesfully.
+[ 2209.600268] [ohci0-controller]: is disable, can not suspend
+[ 2209.600289] [ehci0-controller]: is disable, can not suspend
+[ 2209.600338] sw_uart_suspend()2017 - uart1 suspend
+[ 2209.600450] sw_uart_suspend()2017 - uart0 suspend
+[ 2209.600476] [cedar] standby suspend
+[ 2209.600619] MBUS_PMU 47fa000.mbus-controller: suspend okay
+[ 2209.610069] PM: suspend of devices complete after 90.202 msecs
+[ 2209.615792] PM: late suspend of devices complete after 5.693 msecs
+[ 2209.618398] PM: noirq suspend of devices complete after 2.577 msecs
+[ 2209.800421] platform wakeup, standby wakesource is:0x800008
+[ 2209.802181] PM: noirq resume of devices complete after 1.615 msecs
+[ 2209.807671] PMIC0: resume early from sleep
+[ 2209.809056] PM: early resume of devices complete after 6.497 msecs
+[ 2209.870306] [ehci0-controller]: is disable, can not resume
+[ 2209.870314] [ohci0-controller]: is disable, can not resume
+[ 2209.870351] MBUS_PMU 47fa000.mbus-controller: resume okay
+[ 2209.870411] disp_resume finish
+[ 2209.870446] [cedar] standby resume
+[ 2209.870510] sw_uart_resume()2059 - uart0 resume. DLH: 0, DLL: 13. 
+[ 2209.870602] sw_uart_resume()2059 - uart1 resume. DLH: 0, DLL: 0. 
+[ 2209.879845] G2D: g2d_resume.
+[ 2209.879868] G2D: g2d_resume succesfully.
+[ 2209.880997] PMU: ricoh61x_battery_resume START ================================================================================
+[ 2209.883519] Suspended for 0.411 seconds
+[ 2209.883644] PMIC0: resume from sleep
+[ 2209.884024] kx122_resume(3159),sleep=0,irq1=27
+[ 2209.884212] kx122_resume,disable irq wakeup source 27
+[ 2209.885580] PM: resume of devices complete after 15.466 msecs
+[ 2209.887603] PM: Finishing wakeup.
+[ 2209.892134] PM: suspend exit 2026-01-24 01:39:31.009805168 UTC
+[ 2209.996469] PMU: ricoh61x_resume_work START info@ea814800 ================================================================================
+[ 2209.996497] PMU : ricoh61x_resume_work : \x09suspend_period_time is 1, sleepExitTime is 1769218771 sleepEntryTime is 1769218770 ==========
+[ 2209.998791] PMU : ricoh61x_resume_work : \x09RICOH61x_INT_IR_ADCL 0x00
+[ 2210.022052] PMU: ricoh61x_resume_work : Discharge Processing (rrf=0)
+[ 2210.022081] PMU: calc_soc_by_currentMethod Suspend(H/W) slp_current(23373), sus_current(17500), fl_current(5873), cc_delta(0) ----------
+[ 2210.039078] PMU: ricoh61x_resume_work : soc_current(541), soc_voltage(1000), Diff(-459), is_low_current(0), , cc_delta=0
+[ 2210.041717] PMU: ricoh61x_resume_work : temp_cc_delta_cap_mas(-4448), extra value(-176) ==========
+[ 2210.054029] PMU:check_charge_status_2 Resume Sus_soc(541), cc(0)
+[ 2210.095474] PMU: ricoh61x_resume_work : STATUS(7), DSOC(541), RSOC(541), init_pswr*100(500), cc_delta(41) ====================
+
+--- logcat
+01-24 03:12:45.809 D/PowerManagerService( 1886): post ForceSuspendcom.android.server.power.PowerManagerService.postForceSuspend:3475 
+01-24 03:12:45.814 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:12:45.814 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:12:45.814 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:12:45.815 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:12:45.825 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:12:45.825 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:12:45.826 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:12:45.827 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:12:45.836 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:12:45.837 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:12:45.837 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:12:45.838 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:12:45.848 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:12:45.849 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:12:45.849 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:12:45.850 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:12:46.767 D/PowerManagerEx( 1886): mWifiMgr.isWifiEnabled(): false
+01-24 03:12:46.767 D/PowerManagerEx( 1886):   getGlobal2ssNormalLock: 0x0
+01-24 03:12:46.767 D/PowerManagerEx( 1886):  tryControlPowerEnhanceInGlobal2ss no_normal_lock: true
+01-24 03:12:46.768 D/PowerManagerEx( 1886): global_2ss: 0
+01-24 03:12:46.769 D/PowerManagerEx( 1886): mWifiMgr.isWifiEnabled(): false
+01-24 03:12:46.769 D/PowerManagerEx( 1886):   getGlobal2ssNormalLock: 0x0
+01-24 03:12:46.769 D/PowerManagerEx( 1886):  tryControlPowerEnhanceInGlobal2ss no_normal_lock: true
+01-24 03:12:46.770 D/PowerManagerEx( 1886): global_2ss: 0
+01-24 03:12:48.949 D/audio_hw_primary( 1738): out_standby
+01-24 03:12:51.775 D/PowerManagerEx( 1886): mWifiMgr.isWifiEnabled(): false
+01-24 03:12:51.775 D/PowerManagerEx( 1886):   getGlobal2ssNormalLock: 0x0
+01-24 03:12:51.775 D/PowerManagerEx( 1886):  tryControlPowerEnhanceInGlobal2ss no_normal_lock: true
+01-24 03:12:51.776 D/PowerManagerEx( 1886): global_2ss: 0
+01-24 03:12:51.776 D/PowerManagerEx( 1886): mWifiMgr.isWifiEnabled(): false
+01-24 03:12:51.777 D/PowerManagerEx( 1886):   getGlobal2ssNormalLock: 0x0
+01-24 03:12:51.777 D/PowerManagerEx( 1886):  tryControlPowerEnhanceInGlobal2ss no_normal_lock: true
+01-24 03:12:51.777 D/PowerManagerEx( 1886): global_2ss: 0
+01-24 03:12:56.785 D/PowerManagerEx( 1886): mWifiMgr.isWifiEnabled(): false
+01-24 03:12:56.785 D/PowerManagerEx( 1886):   getGlobal2ssNormalLock: 0x0
+01-24 03:12:56.785 D/PowerManagerEx( 1886):  tryControlPowerEnhanceInGlobal2ss no_normal_lock: true
+01-24 03:12:56.785 D/PowerManagerEx( 1886): global_2ss: 0
+01-24 03:12:56.786 D/PowerManagerEx( 1886): mWifiMgr.isWifiEnabled(): false
+01-24 03:12:56.787 D/PowerManagerEx( 1886):   getGlobal2ssNormalLock: 0x0
+01-24 03:12:56.787 D/PowerManagerEx( 1886):  tryControlPowerEnhanceInGlobal2ss no_normal_lock: true
+01-24 03:12:56.787 D/PowerManagerEx( 1886): global_2ss: 0
+01-24 03:13:00.008 D/PowerManagerEx( 1886): TimeTickReceiver > ACTION_TIME_TICK
+01-24 03:13:19.865 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:13:19.866 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:13:19.866 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:13:19.867 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:13:20.032 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:13:20.033 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:13:20.033 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:13:20.034 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:13:20.334 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:13:20.335 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:13:20.337 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:13:20.338 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:13:25.440 D/PowerManagerEx( 1886): =========   before USB Plug [false] ========
+01-24 03:13:25.441 I/PowerManagerEx( 1886): ActionBeforeUsbPlugLocked: status = 3
+01-24 03:13:45.797 D/PowerManagerService( 1886): run droid_force_deep_sleep.shcom.android.server.power.PowerManagerService.forceSuspendImpl:3433 
+01-24 03:14:00.007 D/PowerManagerEx( 1886): TimeTickReceiver > ACTION_TIME_TICK
+01-24 03:14:00.355 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:14:00.356 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:14:00.356 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:14:00.357 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:14:00.499 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:14:00.499 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:14:00.499 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:14:00.501 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:14:00.801 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:14:00.801 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:14:00.803 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:14:00.804 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:14:27.533 D/PowerManagerEx( 1886): =========   before USB Plug [false] ========
+01-24 03:14:27.534 I/PowerManagerEx( 1886): ActionBeforeUsbPlugLocked: status = 3
+01-24 03:15:00.008 D/PowerManagerEx( 1886): TimeTickReceiver > ACTION_TIME_TICK
+01-24 03:15:00.558 W/ContextImpl( 1886): Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcast:966 com.android.server.power.PowerManagerService$POSDemoTask.run:191 android.os.Handler.handleCallback:793 android.os.Handler.dispatchMessage:99 android.os.Looper.loop:164 
+01-24 03:15:03.755 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:15:03.756 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:15:03.756 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:15:03.757 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:15:03.905 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:15:03.906 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:15:03.906 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:15:03.908 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:15:04.207 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:15:04.208 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:15:04.210 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:15:04.211 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:15:28.465 D/PowerManagerEx( 1886): =========   before USB Plug [false] ========
+01-24 03:15:28.465 I/PowerManagerEx( 1886): ActionBeforeUsbPlugLocked: status = 3
+01-24 03:16:00.008 D/PowerManagerEx( 1886): TimeTickReceiver > ACTION_TIME_TICK
+01-24 03:16:03.964 W/ContextImpl( 1886): Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcast:966 com.android.server.power.PowerManagerService$POSDemoTask.run:191 android.os.Handler.handleCallback:793 android.os.Handler.dispatchMessage:99 android.os.Looper.loop:164 
+01-24 03:16:17.149 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:16:17.149 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:16:17.149 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:17.151 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:16:17.282 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:16:17.283 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:16:17.283 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:17.284 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:16:17.584 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:17.585 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:16:17.587 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:17.587 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:1========
+01-24 03:16:24.878 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:16:24.879 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:16:24.879 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:24.880 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:16:24.889 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:16:24.890 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:16:24.890 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:24.891 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:16:24.901 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:16:24.902 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:16:24.902 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:24.903 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:16:24.913 D/PowerManagerService( 1886): >>>>> userActivity
+01-24 03:16:24.913 E/PowerManagerService( 1886): Tommy-CHECK-1 event:0mPstate.get(): 1
+01-24 03:16:24.914 D/PowerManagerEx( 1886): >>>>> beforeuserActivityNoUpdateLocked
+01-24 03:16:24.915 D/PowerManagerEx( 1886): =========   onUserActivityLocked event:0========
+01-24 03:16:24.925 D/PowerManagerService( 1886): >>>>> userActivity
+
+--- busy processes
+Tasks: 181 total,   1 running, 180 sleeping,   0 stopped,   0 zombie
+Mem:    869548k total,   592404k used,   277144k free,      840k buffers
+Swap:   652156k total,        0k used,   652156k free,   272984k cached
+400%cpu  11%user   0%nice  31%sys 358%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS                       
+ 4593 root         20   0 5.4M 2.5M 2.1M R 40.0   0.3   0:00.25 top -b -n 1
+ 4485 root         20   0    0    0    0 S  2.2   0.0   0:00.09 [kworker/0:0]
+ 1596 logd         30  10  14M 5.2M 2.0M S  2.2   0.6   3:05.41 logd
+ 4592 root         20   0 5.4M 2.5M 2.0M S  0.0   0.2   0:00.06 head -25
+ 4591 root         20   0 5.4M 2.4M 2.0M S  0.0   0.2   0:00.06 timeout 10 top -b -n 1
+ 4570 u0_a23       20   0 1.0G  76M  64M S  0.0   8.9   0:02.76 com.topjohnwu.magisk
+ 4495 root         20   0 4.3M 2.1M 1.7M S  0.0   0.2   0:00.20 sh
+ 4490 u0_a49       20   0 4.2M 2.0M 1.7M S  0.0   0.2   0:00.06 su
+ 4479 root         20   0    0    0    0 S  0.0   0.0   0:00.07 [kworker/u8:3]
+ 4470 root         20   0    0    0    0 S  0.0   0.0   0:00.14 [kworker/u8:0]
+ 4463 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:1]
+ 4419 root         20   0    0    0    0 S  0.0   0.0   0:00.41 [kworker/u8:2]
+ 4383 root         20   0    0    0    0 S  0.0   0.0   0:01.04 [kworker/u8:1]
+ 4361 system       20   0 1.0G  56M  47M S  0.0   6.6   0:00.36 com.netronix.fw_upgrade_ota
+ 4357 root         20   0    0    0    0 S  0.0   0.0   0:00.04 [kworker/1:1]
+ 4298 root         20   0    0    0    0 S  0.0   0.0   0:02.60 [kworker/0:2]
+ 4190 root         20   0    0    0    0 S  0.0   0.0   0:00.13 [kworker/3:0]
+ 3944 u0_a49       10 -10 1.0G  96M  79M S  0.0  11.3   1:25.26 app.tinta
+ 3188 root         20   0    0    0    0 S  0.0   0.0   0:00.08 [kworker/3:2]
+ 3034 root         RT   0    0    0    0 S  0.0   0.0   0:00.06 [irq/27-kx122]
+
+--- input
+event0 soc@03000000:gpio-keys
+event1 Elan Touchscreen
+event2 kx122-accel
+event3 audiocodec sunxi Audio Jack
